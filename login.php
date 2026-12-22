@@ -351,8 +351,7 @@ if (isset($_POST['login'])) {
         <a href="insert.php">Create New Account</a>
     </div>
 
-    <div class="footer">
-        © 2026 Rockliz Hospital Care. All Rights Reserved.
+    <div class="footer">        © 2026 Rockliz Hospital Care. All Rights Reserved.
     </div>
 
 </div>
